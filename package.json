@@ -8,11 +8,10 @@
     "build:lib": "ng build serotask && node scripts/postbuild.mjs",
     "watch:lib": "ng build serotask --watch --configuration development",
     "build:demo": "ng build demo",
+    "build:pages": "node scripts/build-pages.mjs",
     "pack:lib": "npm run build:lib && cd dist/serotask && npm pack",
     "publish:lib": "npm run build:lib && cd dist/serotask && npm publish --access public",
-    "test": "npx tsx tests/verify.ts",
-    "build:demo": "ng build demo",
-"build:pages": "node scripts/build-pages.mjs",
+    "test": "npx tsx tests/verify.ts"
   },
   "dependencies": {
     "@angular/common": "^22.3.0",
