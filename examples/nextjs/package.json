@@ -1,0 +1,17 @@
+{
+  "name": "serotask-nextjs-example",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@serotask/ngx-qr": "file:../../dist/serotask/serotask-ngx-qr-0.0.1.tgz",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "~5.8.0"
+  }
+}

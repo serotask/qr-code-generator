@@ -1,0 +1,45 @@
+{
+  "name": "@serotask/ngx-qr",
+  "version": "0.0.1",
+  "description": "QR toolkit for Angular, React and Next.js (and plain JS) with zero dependencies: generate styled QR codes (pattern, eyes, gradient, logo, frame) and scan from camera or images. Encoder and decoder are original code.",
+  "keywords": [
+    "angular",
+    "ngx",
+    "react",
+    "nextjs",
+    "qr",
+    "qrcode",
+    "qr-scanner",
+    "qr-generator",
+    "serotask"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "peerDependencies": {
+    "@angular/common": ">=19.0.0",
+    "@angular/core": ">=19.0.0",
+    "@angular/platform-browser": ">=19.0.0",
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependenciesMeta": {
+    "@angular/common": {
+      "optional": true
+    },
+    "@angular/core": {
+      "optional": true
+    },
+    "@angular/platform-browser": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  }
+}

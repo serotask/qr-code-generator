@@ -1,0 +1,35 @@
+{
+  "name": "serotask-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve demo",
+    "build:lib": "ng build serotask && node scripts/postbuild.mjs",
+    "watch:lib": "ng build serotask --watch --configuration development",
+    "build:demo": "ng build demo",
+    "pack:lib": "npm run build:lib && cd dist/serotask && npm pack",
+    "publish:lib": "npm run build:lib && cd dist/serotask && npm publish --access public",
+    "test": "npx tsx tests/verify.ts"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.16.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "ng-packagr": "^22.3.0",
+    "typescript": "~6.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
