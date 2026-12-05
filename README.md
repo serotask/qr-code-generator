@@ -22,11 +22,11 @@ One npm package, `@serotask/ngx-qr`, for Angular, React, Next.js and plain JS. *
 
     npm i @serotask/ngx-qr
 
-| You use             | Import from                | Needs                |
-|---------------------|----------------------------|----------------------|
-| Angular 19+         | `@serotask/ngx-qr`         | `@angular/*`         |
-| React 17+ / Next.js | `@serotask/ngx-qr/react`   | `react`, `react-dom` |
-| Vanilla / Vue / Svelte / Node | `@serotask/ngx-qr/core` | nothing        |
+| You use                       | Import from              | Needs                |
+| ----------------------------- | ------------------------ | -------------------- |
+| Angular 19+                   | `@serotask/ngx-qr`       | `@angular/*`         |
+| React 17+ / Next.js           | `@serotask/ngx-qr/react` | `react`, `react-dom` |
+| Vanilla / Vue / Svelte / Node | `@serotask/ngx-qr/core`  | nothing              |
 
 Full usage and API: [projects/serotask/README.md](projects/serotask/README.md).
 
@@ -79,6 +79,12 @@ The sub-path is the repo name, taken from `github.event.repository.name` in CI. 
 
 Camera scanning in the demo needs HTTPS, which GitHub Pages provides.
 
+## Author
+
+Built by [Satendra Rajput](https://satendra2rajput.com) · [serotask.com](https://serotask.com)
+
+Found a bug or want a feature? [Open an issue](https://github.com/serotask/qr-code-generator/issues).
+
 ## License
 
-MIT
+MIT © Satendra Rajput
