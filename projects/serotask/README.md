@@ -5,6 +5,8 @@ logo, frame) and scan from the camera or from images.
 
 **Zero dependencies.** The QR encoder and the scanner are both original code inside the package.
 
+**Live demo:** https://serotask.github.io/qr-code-generator/
+
 ```bash
 npm i @serotask/ngx-qr
 ```
